@@ -1,14 +1,13 @@
 ---
 name: bunosh-fundamentals
 description: >-
-  Core principles for authoring Bunosh task files. Use this skill whenever the
-  user is writing, editing, reviewing, or debugging a Bunoshfile.js (or
+  Core principles for authoring Bunosh task files.   
+  Use this skill whenever the user is writing, editing, reviewing, or debugging a Bunoshfile.js (or
   Bunoshfile.<namespace>.js), runs `bunosh <command>`, asks why a bunosh command
   isn't showing up or its arguments/options aren't parsed as expected, or wants
   to know how exported functions become CLI commands. Trigger this even when the
   user just says "add a task", "make a bunosh command", or pastes a Bunoshfile —
-  Bunosh has non-obvious naming and argument rules that are easy to get wrong
-  without this skill.
+  Call it when agent tries to write custom JS scripts into /scripts but Bunoshfile is already present in project
 ---
 
 # Bunosh Fundamentals
