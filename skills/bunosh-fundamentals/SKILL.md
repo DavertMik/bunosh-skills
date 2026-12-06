@@ -378,6 +378,8 @@ is written:
   around early returns).
 - One exported function per logical command; factor shared logic into
   non-exported helpers.
+- **Do not maintain parallel `scripts/` dir, Bunosh is the only source of internal JS scripting. Avoid writing additinal scripts into it, keep scripts in Bunoshfile.
+  If needed split Bunoshfile to namespaces if it becomes to big
 - **No pass-through wrappers — commands are just functions, call them
   directly.** Don't create a `fooRun(...)`/`doFoo(...)` twin whose only job is
   to be called by the exported `foo` and by some other function. An exported
