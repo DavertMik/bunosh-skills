@@ -3,11 +3,6 @@
 Agent skills for working with [Bunosh](https://buno.sh) — a task runner that turns
 JavaScript functions into CLI commands.
 
-| Skill | Use it when |
-|-------|-------------|
-| [`bunosh-fundamentals`](./bunosh-fundamentals) | Writing, editing, or debugging a `Bunoshfile.js`; you need to know how functions become commands, how args/options map, or how tasks behave. |
-| [`migrate-to-bunosh`](./migrate-to-bunosh) | Converting existing bash scripts, npm/package.json scripts, Makefiles, or Node.js scripts into a single `Bunoshfile.js`. |
-
 ## Installation
 
 Pick whichever fits your setup. All three install both skills.
