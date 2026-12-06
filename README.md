@@ -14,12 +14,21 @@ Pick whichever fits your setup. All three install both skills.
 
 ### 1. Claude Code plugin (recommended)
 
-This repo is a Claude Code plugin marketplace. Inside Claude Code:
+Inside Claude Code, run these as **two separate commands**:
 
-```text
-/plugin marketplace add DavertMik/bunosh-skills
-/plugin install bunosh@bunosh-plugins
-```
+1. Add the marketplace:
+
+   ```text
+   /plugin marketplace add DavertMik/bunosh-skills
+   ```
+
+2. Install the plugin:
+
+   ```text
+   /plugin install bunosh@bunosh-plugins
+   ```
+
+Restart Claude Code, then run `/plugin` to confirm **bunosh** is enabled.
 
 Updates: `/plugin marketplace update bunosh-plugins`. Skills install
 namespaced as `bunosh:bunosh-fundamentals` and `bunosh:migrate-to-bunosh`.
